@@ -9,6 +9,19 @@
     "geom:bbox":"22.94548,-5.45186,22.94548,-5.45186",
     "geom:latitude":-5.45186,
     "geom:longitude":22.94548,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Tshishiba",
+    "gn:country_code":"CD",
+    "gn:dem":653,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12503774,
+    "gn:latitude":-5.45186,
+    "gn:longitude":22.94548,
+    "gn:modification_date":"2023-01-09",
+    "gn:name":"Tshishiba",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680517 (Lulua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12503774: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503774"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013166,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Tshishiba",
     "wof:parent_id":1091680517,
     "wof:placetype":"locality",

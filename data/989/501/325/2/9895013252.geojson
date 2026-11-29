@@ -9,6 +9,19 @@
     "geom:bbox":"17.59863,-1.75316,17.59863,-1.75316",
     "geom:latitude":-1.75316,
     "geom:longitude":17.59863,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Besaw",
+    "gn:country_code":"CD",
+    "gn:dem":444,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510915,
+    "gn:latitude":-1.75316,
+    "gn:longitude":17.59863,
+    "gn:modification_date":"2023-02-02",
+    "gn:name":"Besaw",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679355 (Mai-Ndombe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510915: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510915"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013252,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Besaw",
     "wof:parent_id":1091679355,
     "wof:placetype":"locality",

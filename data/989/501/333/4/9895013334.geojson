@@ -9,6 +9,19 @@
     "geom:bbox":"30.0611,3.37688,30.0611,3.37688",
     "geom:latitude":3.37688,
     "geom:longitude":30.0611,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Tandro",
+    "gn:country_code":"CD",
+    "gn:dem":918,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13412464,
+    "gn:latitude":3.37688,
+    "gn:longitude":30.0611,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Tandro",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679755 (Haut-Uele), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13412464: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13412464"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013334,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Tandro",
     "wof:parent_id":1091679755,
     "wof:placetype":"locality",

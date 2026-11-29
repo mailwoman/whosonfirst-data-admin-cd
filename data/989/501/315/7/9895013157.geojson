@@ -9,6 +9,19 @@
     "geom:bbox":"27.70586,-4.03723,27.70586,-4.03723",
     "geom:latitude":-4.03723,
     "geom:longitude":27.70586,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"09",
+    "gn:asciiname":"Ngunda",
+    "gn:country_code":"CD",
+    "gn:dem":1167,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12495146,
+    "gn:latitude":-4.03723,
+    "gn:longitude":27.70586,
+    "gn:modification_date":"2022-10-06",
+    "gn:name":"Ngunda",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680093 (Maniema), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12495146: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12495146"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013157,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Ngunda",
     "wof:parent_id":1091680093,
     "wof:placetype":"locality",

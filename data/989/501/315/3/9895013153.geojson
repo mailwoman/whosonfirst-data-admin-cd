@@ -9,6 +9,19 @@
     "geom:bbox":"13.47705,-5.79329,13.47705,-5.79329",
     "geom:latitude":-5.79329,
     "geom:longitude":13.47705,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"09",
+    "gn:asciiname":"Vivi",
+    "gn:country_code":"CD",
+    "gn:dem":27,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12382037,
+    "gn:latitude":-5.79329,
+    "gn:longitude":13.47705,
+    "gn:modification_date":"2023-02-06",
+    "gn:name":"Vivi",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679303 (Bas-Fleuve), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12382037: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12382037"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013153,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Vivi",
     "wof:parent_id":1091679303,
     "wof:placetype":"locality",

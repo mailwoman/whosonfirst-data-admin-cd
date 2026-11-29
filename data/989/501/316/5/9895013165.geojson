@@ -9,6 +9,19 @@
     "geom:bbox":"23.25626,-5.6077,23.25626,-5.6077",
     "geom:latitude":-5.6077,
     "geom:longitude":23.25626,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Tumba-Mukendji",
+    "gn:country_code":"CD",
+    "gn:dem":652,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12503773,
+    "gn:latitude":-5.6077,
+    "gn:longitude":23.25626,
+    "gn:modification_date":"2023-01-09",
+    "gn:name":"Tumba-Mukendji",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680517 (Lulua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12503773: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503773"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013165,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Tumba-Mukendji",
     "wof:parent_id":1091680517,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"17.15063,-3.26567,17.15063,-3.26567",
     "geom:latitude":-3.26567,
     "geom:longitude":17.15063,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Bomu-Fioti",
+    "gn:country_code":"CD",
+    "gn:dem":319,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510912,
+    "gn:latitude":-3.26567,
+    "gn:longitude":17.15063,
+    "gn:modification_date":"2023-02-02",
+    "gn:name":"Bomu-Fioti",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679455 (Plateaux), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510912: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510912"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013251,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Bomu-Fioti",
     "wof:parent_id":1091679455,
     "wof:placetype":"locality",

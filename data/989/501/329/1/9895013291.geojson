@@ -9,6 +9,19 @@
     "geom:bbox":"28.58758,-10.2527,28.58758,-10.2527",
     "geom:latitude":-10.2527,
     "geom:longitude":28.58758,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Kila",
+    "gn:country_code":"CD",
+    "gn:dem":957,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12511095,
+    "gn:latitude":-10.2527,
+    "gn:longitude":28.58758,
+    "gn:modification_date":"2023-02-08",
+    "gn:name":"Kila",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680333 (Haut-Katanga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12511095: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12511095"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013291,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kila",
     "wof:parent_id":1091680333,
     "wof:placetype":"locality",

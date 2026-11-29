@@ -9,6 +9,19 @@
     "geom:bbox":"21.3456,-5.86272,21.3456,-5.86272",
     "geom:latitude":-5.86272,
     "geom:longitude":21.3456,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"04",
+    "gn:asciiname":"Tshibinda",
+    "gn:country_code":"CD",
+    "gn:dem":611,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13413315,
+    "gn:latitude":-5.86272,
+    "gn:longitude":21.3456,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Tshibinda",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680543 (Kasai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13413315: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13413315"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013365,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Tshibinda",
     "wof:parent_id":1091680543,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.34237,-5.72088,29.34237,-5.72088",
     "geom:latitude":-5.72088,
     "geom:longitude":29.34237,
+    "gn:admin1_code":"29",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Bendela",
+    "gn:country_code":"CD",
+    "gn:dem":770,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510839,
+    "gn:latitude":-5.72088,
+    "gn:longitude":29.34237,
+    "gn:modification_date":"2023-01-31",
+    "gn:name":"Bendela",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680307 (Tanganyka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510839: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510839"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013236,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Bendela",
     "wof:parent_id":1091680307,
     "wof:placetype":"locality",

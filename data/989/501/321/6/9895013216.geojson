@@ -9,6 +9,19 @@
     "geom:bbox":"20.36882,3.11199,20.36882,3.11199",
     "geom:latitude":3.11199,
     "geom:longitude":20.36882,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Boyasengaturu",
+    "gn:country_code":"CD",
+    "gn:dem":458,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510371,
+    "gn:latitude":3.11199,
+    "gn:longitude":20.36882,
+    "gn:modification_date":"2023-01-25",
+    "gn:name":"Boyasengaturu",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679605 (Nord-Ubangi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510371: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510371"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013216,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Boyasengaturu",
     "wof:parent_id":1091679605,
     "wof:placetype":"locality",

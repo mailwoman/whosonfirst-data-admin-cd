@@ -9,6 +9,19 @@
     "geom:bbox":"30.70638,2.17119,30.70638,2.17119",
     "geom:latitude":2.17119,
     "geom:longitude":30.70638,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Rabu",
+    "gn:country_code":"CD",
+    "gn:dem":1841,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13412456,
+    "gn:latitude":2.17119,
+    "gn:longitude":30.70638,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Rabu",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679797 (Ituri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13412456: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13412456"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013330,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Rabu",
     "wof:parent_id":1091679797,
     "wof:placetype":"locality",

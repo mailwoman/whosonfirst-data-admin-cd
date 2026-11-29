@@ -9,6 +9,19 @@
     "geom:bbox":"17.94658,-7.13135,17.94658,-7.13135",
     "geom:latitude":-7.13135,
     "geom:longitude":17.94658,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Panzi",
+    "gn:country_code":"CD",
+    "gn:dem":882,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13414325,
+    "gn:latitude":-7.13135,
+    "gn:longitude":17.94658,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Panzi",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679429 (Kwango), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13414325: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13414325"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013412,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Panzi",
     "wof:parent_id":1091679429,
     "wof:placetype":"locality",

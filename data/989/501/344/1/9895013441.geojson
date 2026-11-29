@@ -9,6 +9,19 @@
     "geom:bbox":"23.31811,-6.28226,23.31811,-6.28226",
     "geom:latitude":-6.28226,
     "geom:longitude":23.31811,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Merode",
+    "gn:country_code":"CD",
+    "gn:dem":784,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13426261,
+    "gn:latitude":-6.28226,
+    "gn:longitude":23.31811,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Merode",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680373 (Tshilenge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13426261: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13426261"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013441,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Merode",
     "wof:parent_id":1091680373,
     "wof:placetype":"locality",

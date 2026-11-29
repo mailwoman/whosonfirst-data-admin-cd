@@ -9,6 +9,19 @@
     "geom:bbox":"22.21434,-8.46729,22.21434,-8.46729",
     "geom:latitude":-8.46729,
     "geom:longitude":22.21434,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Tshibuma",
+    "gn:country_code":"CD",
+    "gn:dem":1036,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13426366,
+    "gn:latitude":-8.46729,
+    "gn:longitude":22.21434,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Tshibuma",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680239 (Lualaba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13426366: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13426366"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013452,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Tshibuma",
     "wof:parent_id":1091680239,
     "wof:placetype":"locality",

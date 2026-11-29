@@ -9,6 +9,19 @@
     "geom:bbox":"21.1418,-0.36691,21.1418,-0.36691",
     "geom:latitude":-0.36691,
     "geom:longitude":21.1418,
+    "gn:admin1_code":"31",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Botshini",
+    "gn:country_code":"CD",
+    "gn:dem":423,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13192412,
+    "gn:latitude":-0.36691,
+    "gn:longitude":21.1418,
+    "gn:modification_date":"2025-01-29",
+    "gn:name":"Botshini",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679649 (Tshuapa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13192412: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13192412"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013320,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Botshini",
     "wof:parent_id":1091679649,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.3221,4.53573,20.3221,4.53573",
     "geom:latitude":4.53573,
     "geom:longitude":20.3221,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"06",
+    "gn:asciiname":"Boso-Dula",
+    "gn:country_code":"CD",
+    "gn:dem":403,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11903502,
+    "gn:latitude":4.53573,
+    "gn:longitude":20.3221,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Boso-Dula",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679605 (Nord-Ubangi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903502: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903502"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013077,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Boso-Dula",
     "wof:parent_id":1091679605,
     "wof:placetype":"locality",

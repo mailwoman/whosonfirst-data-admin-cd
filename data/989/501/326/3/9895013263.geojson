@@ -9,6 +9,19 @@
     "geom:bbox":"16.60011,-5.94246,16.60011,-5.94246",
     "geom:latitude":-5.94246,
     "geom:longitude":16.60011,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Kabamba",
+    "gn:country_code":"CD",
+    "gn:dem":394,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510951,
+    "gn:latitude":-5.94246,
+    "gn:longitude":16.60011,
+    "gn:modification_date":"2023-02-03",
+    "gn:name":"Kabamba",
+    "gn:timezone":"Africa/Luanda",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679429 (Kwango), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510951: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510951"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013263,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kabamba",
     "wof:parent_id":1091679429,
     "wof:placetype":"locality",

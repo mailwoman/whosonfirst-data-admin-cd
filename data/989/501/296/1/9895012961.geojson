@@ -9,7 +9,20 @@
     "geom:bbox":"29.73681,-7.08408,29.73681,-7.08408",
     "geom:latitude":-7.08408,
     "geom:longitude":29.73681,
+    "gn:admin1_code":"29",
+    "gn:admin2_code":"04",
+    "gn:asciiname":"Baudhuinville",
+    "gn:country_code":"CD",
+    "gn:dem":1135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":209000,
+    "gn:latitude":-7.08408,
+    "gn:longitude":29.73681,
+    "gn:modification_date":"2023-11-29",
+    "gn:name":"Baudhuinville",
     "gn:population":81181,
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680307 (Tanganyka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 209000: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/209000"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895012961,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Baudhuinville",
     "wof:parent_id":1091680307,
     "wof:placetype":"locality",

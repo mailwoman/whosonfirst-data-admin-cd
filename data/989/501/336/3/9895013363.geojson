@@ -9,6 +9,19 @@
     "geom:bbox":"19.57684,-5.71248,19.57684,-5.71248",
     "geom:latitude":-5.71248,
     "geom:longitude":19.57684,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"10",
+    "gn:asciiname":"Lozo",
+    "gn:country_code":"CD",
+    "gn:dem":609,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13413296,
+    "gn:latitude":-5.71248,
+    "gn:longitude":19.57684,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Lozo",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679385 (Kwilu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13413296: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13413296"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013363,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Lozo",
     "wof:parent_id":1091679385,
     "wof:placetype":"locality",

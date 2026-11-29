@@ -9,6 +9,19 @@
     "geom:bbox":"29.42405,0.50227,29.42405,0.50227",
     "geom:latitude":0.50227,
     "geom:longitude":29.42405,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"09",
+    "gn:asciiname":"Kasinga",
+    "gn:country_code":"CD",
+    "gn:dem":1092,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919499,
+    "gn:latitude":0.50227,
+    "gn:longitude":29.42405,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Kasinga",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679907 (Beni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919499: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919499"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013112,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kasinga",
     "wof:parent_id":1091679907,
     "wof:placetype":"locality",

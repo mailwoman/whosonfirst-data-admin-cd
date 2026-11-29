@@ -9,7 +9,20 @@
     "geom:bbox":"20.49769,2.37351,20.49769,2.37351",
     "geom:latitude":2.37351,
     "geom:longitude":20.49769,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Binga",
+    "gn:country_code":"CD",
+    "gn:dem":384,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":218855,
+    "gn:latitude":2.37351,
+    "gn:longitude":20.49769,
+    "gn:modification_date":"2023-11-29",
+    "gn:name":"Binga",
     "gn:population":96790,
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679647 (Mongala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 218855: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/218855"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895012966,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Binga",
     "wof:parent_id":1091679647,
     "wof:placetype":"locality",

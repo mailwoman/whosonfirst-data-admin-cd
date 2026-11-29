@@ -9,6 +9,19 @@
     "geom:bbox":"14.3105,-4.38691,14.3105,-4.38691",
     "geom:latitude":-4.38691,
     "geom:longitude":14.3105,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"10",
+    "gn:asciiname":"Musanda",
+    "gn:country_code":"CD",
+    "gn:dem":477,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13414275,
+    "gn:latitude":-4.38691,
+    "gn:longitude":14.3105,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Musanda",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679331 (Cataractes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13414275: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13414275"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013405,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Musanda",
     "wof:parent_id":1091679331,
     "wof:placetype":"locality",

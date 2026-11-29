@@ -9,7 +9,20 @@
     "geom:bbox":"27.39894,-7.29862,27.39894,-7.29862",
     "geom:latitude":-7.29862,
     "geom:longitude":27.39894,
+    "gn:admin1_code":"29",
+    "gn:admin2_code":"06",
+    "gn:asciiname":"Manono",
+    "gn:country_code":"CD",
+    "gn:dem":635,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":209598,
+    "gn:latitude":-7.29862,
+    "gn:longitude":27.39894,
+    "gn:modification_date":"2023-11-29",
+    "gn:name":"Manono",
     "gn:population":82465,
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680307 (Tanganyka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 209598: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/209598"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895012962,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Manono",
     "wof:parent_id":1091680307,
     "wof:placetype":"locality",

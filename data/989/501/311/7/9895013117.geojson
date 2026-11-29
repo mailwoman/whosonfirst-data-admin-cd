@@ -9,6 +9,19 @@
     "geom:bbox":"29.3659,0.44815,29.3659,0.44815",
     "geom:latitude":0.44815,
     "geom:longitude":29.3659,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"09",
+    "gn:asciiname":"Mbumbi",
+    "gn:country_code":"CD",
+    "gn:dem":1135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919562,
+    "gn:latitude":0.44815,
+    "gn:longitude":29.3659,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Mbumbi",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679907 (Beni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919562: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919562"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013117,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Mbumbi",
     "wof:parent_id":1091679907,
     "wof:placetype":"locality",

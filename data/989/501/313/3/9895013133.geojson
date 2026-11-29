@@ -9,6 +9,19 @@
     "geom:bbox":"30.4516,1.41602,30.4516,1.41602",
     "geom:latitude":1.41602,
     "geom:longitude":30.4516,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Nyamussasi",
+    "gn:country_code":"CD",
+    "gn:dem":639,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952145,
+    "gn:latitude":1.41602,
+    "gn:longitude":30.4516,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Nyamussasi",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679797 (Ituri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952145: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952145"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013133,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Nyamussasi",
     "wof:parent_id":1091679797,
     "wof:placetype":"locality",

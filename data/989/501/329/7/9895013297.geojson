@@ -9,6 +9,19 @@
     "geom:bbox":"25.58324,-0.14593,25.58324,-0.14593",
     "geom:latitude":-0.14593,
     "geom:longitude":25.58324,
+    "gn:admin1_code":"30",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Wanie-Mundu",
+    "gn:country_code":"CD",
+    "gn:dem":445,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12511135,
+    "gn:latitude":-0.14593,
+    "gn:longitude":25.58324,
+    "gn:modification_date":"2023-02-09",
+    "gn:name":"Wanie-Mundu",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679679 (Tshopo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12511135: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12511135"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013297,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Wanie-Mundu",
     "wof:parent_id":1091679679,
     "wof:placetype":"locality",

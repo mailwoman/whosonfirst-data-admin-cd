@@ -9,6 +9,19 @@
     "geom:bbox":"15.16391,-4.42691,15.16391,-4.42691",
     "geom:latitude":-4.42691,
     "geom:longitude":15.16391,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"00",
+    "gn:asciiname":"Matadi",
+    "gn:country_code":"CD",
+    "gn:dem":242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13426510,
+    "gn:latitude":-4.42691,
+    "gn:longitude":15.16391,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Matadi",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679225 (Lukunga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13426510: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13426510"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013457,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Matadi",
     "wof:parent_id":1091679225,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.37921,3.54351,20.37921,3.54351",
     "geom:latitude":3.54351,
     "geom:longitude":20.37921,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Botorofio",
+    "gn:country_code":"CD",
+    "gn:dem":481,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13413008,
+    "gn:latitude":3.54351,
+    "gn:longitude":20.37921,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Botorofio",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679605 (Nord-Ubangi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13413008: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13413008"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013346,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Botorofio",
     "wof:parent_id":1091679605,
     "wof:placetype":"locality",

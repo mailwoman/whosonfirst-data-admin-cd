@@ -9,6 +9,19 @@
     "geom:bbox":"19.56247,1.84252,19.56247,1.84252",
     "geom:latitude":1.84252,
     "geom:longitude":19.56247,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Imbenza",
+    "gn:country_code":"CD",
+    "gn:dem":366,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12503859,
+    "gn:latitude":1.84252,
+    "gn:longitude":19.56247,
+    "gn:modification_date":"2023-01-10",
+    "gn:name":"Imbenza",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679539 (Equateur), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12503859: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503859"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013187,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Imbenza",
     "wof:parent_id":1091679539,
     "wof:placetype":"locality",

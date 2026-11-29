@@ -9,6 +9,19 @@
     "geom:bbox":"12.7171,-5.97282,12.7171,-5.97282",
     "geom:latitude":-5.97282,
     "geom:longitude":12.7171,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"03",
+    "gn:asciiname":"Ponta da Lenha",
+    "gn:country_code":"CD",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12511003,
+    "gn:latitude":-5.97282,
+    "gn:longitude":12.7171,
+    "gn:modification_date":"2023-02-06",
+    "gn:name":"Ponta da Lenha",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679303 (Bas-Fleuve), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12511003: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12511003"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013277,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Ponta da Lenha",
     "wof:parent_id":1091679303,
     "wof:placetype":"locality",

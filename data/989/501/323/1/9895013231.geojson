@@ -9,6 +9,19 @@
     "geom:bbox":"28.80739,-2.26779,28.80739,-2.26779",
     "geom:latitude":-2.26779,
     "geom:longitude":28.80739,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Bwengehera",
+    "gn:country_code":"CD",
+    "gn:dem":1763,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510814,
+    "gn:latitude":-2.26779,
+    "gn:longitude":28.80739,
+    "gn:modification_date":"2023-01-30",
+    "gn:name":"Bwengehera",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680001 (Sud-Kivu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510814: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510814"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013231,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Bwengehera",
     "wof:parent_id":1091680001,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"15.38525,-4.62021,15.38525,-4.62021",
     "geom:latitude":-4.62021,
     "geom:longitude":15.38525,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"00",
+    "gn:asciiname":"Luzumu",
+    "gn:country_code":"CD",
+    "gn:dem":387,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13426511,
+    "gn:latitude":-4.62021,
+    "gn:longitude":15.38525,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Luzumu",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679225 (Lukunga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13426511: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13426511"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013458,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Luzumu",
     "wof:parent_id":1091679225,
     "wof:placetype":"locality",

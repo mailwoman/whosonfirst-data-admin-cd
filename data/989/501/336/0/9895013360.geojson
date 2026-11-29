@@ -9,6 +9,19 @@
     "geom:bbox":"18.29407,-5.41236,18.29407,-5.41236",
     "geom:latitude":-5.41236,
     "geom:longitude":18.29407,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"12",
+    "gn:asciiname":"Kibolo",
+    "gn:country_code":"CD",
+    "gn:dem":664,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13413291,
+    "gn:latitude":-5.41236,
+    "gn:longitude":18.29407,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Kibolo",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679385 (Kwilu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13413291: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13413291"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013360,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kibolo",
     "wof:parent_id":1091679385,
     "wof:placetype":"locality",

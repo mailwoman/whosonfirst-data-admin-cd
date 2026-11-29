@@ -9,6 +9,19 @@
     "geom:bbox":"18.22233,1.0686,18.22233,1.0686",
     "geom:latitude":1.0686,
     "geom:longitude":18.22233,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"04",
+    "gn:asciiname":"Suka",
+    "gn:country_code":"CD",
+    "gn:dem":357,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12503858,
+    "gn:latitude":1.0686,
+    "gn:longitude":18.22233,
+    "gn:modification_date":"2023-01-10",
+    "gn:name":"Suka",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679539 (Equateur), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12503858: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503858"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013186,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Suka",
     "wof:parent_id":1091679539,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"24.52899,-5.99566,24.52899,-5.99566",
     "geom:latitude":-5.99566,
     "geom:longitude":24.52899,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Kifuse",
+    "gn:country_code":"CD",
+    "gn:dem":764,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13413573,
+    "gn:latitude":-5.99566,
+    "gn:longitude":24.52899,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Kifuse",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680435 (Kabinda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13413573: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13413573"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013393,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kifuse",
     "wof:parent_id":1091680435,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.08473,1.46971,22.08473,1.46971",
     "geom:latitude":1.46971,
     "geom:longitude":22.08473,
+    "gn:admin1_code":"31",
+    "gn:admin2_code":"04",
+    "gn:asciiname":"Bofongo",
+    "gn:country_code":"CD",
+    "gn:dem":413,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510852,
+    "gn:latitude":1.46971,
+    "gn:longitude":22.08473,
+    "gn:modification_date":"2023-01-31",
+    "gn:name":"Bofongo",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679649 (Tshuapa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510852: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510852"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013243,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Bofongo",
     "wof:parent_id":1091679649,
     "wof:placetype":"locality",

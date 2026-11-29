@@ -9,6 +9,19 @@
     "geom:bbox":"18.92664,-1.49444,18.92664,-1.49444",
     "geom:latitude":-1.49444,
     "geom:longitude":18.92664,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"03",
+    "gn:asciiname":"Kiri",
+    "gn:country_code":"CD",
+    "gn:dem":362,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13414201,
+    "gn:latitude":-1.49444,
+    "gn:longitude":18.92664,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Kiri",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679355 (Mai-Ndombe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13414201: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13414201"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013398,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kiri",
     "wof:parent_id":1091679355,
     "wof:placetype":"locality",

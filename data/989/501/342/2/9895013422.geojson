@@ -9,6 +9,19 @@
     "geom:bbox":"23.52121,-10.60703,23.52121,-10.60703",
     "geom:latitude":-10.60703,
     "geom:longitude":23.52121,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Kapombo",
+    "gn:country_code":"CD",
+    "gn:dem":1087,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13414399,
+    "gn:latitude":-10.60703,
+    "gn:longitude":23.52121,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Kapombo",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680239 (Lualaba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13414399: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13414399"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013422,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kapombo",
     "wof:parent_id":1091680239,
     "wof:placetype":"locality",

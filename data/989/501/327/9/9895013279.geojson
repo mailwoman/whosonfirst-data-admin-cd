@@ -9,6 +9,19 @@
     "geom:bbox":"20.84617,-6.68189,20.84617,-6.68189",
     "geom:latitude":-6.68189,
     "geom:longitude":20.84617,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Muatshiyamvua",
+    "gn:country_code":"CD",
+    "gn:dem":663,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12511037,
+    "gn:latitude":-6.68189,
+    "gn:longitude":20.84617,
+    "gn:modification_date":"2023-02-07",
+    "gn:name":"Muatshiyamvua",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680543 (Kasai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12511037: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12511037"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013279,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Muatshiyamvua",
     "wof:parent_id":1091680543,
     "wof:placetype":"locality",

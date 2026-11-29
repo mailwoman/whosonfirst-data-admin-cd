@@ -9,6 +9,19 @@
     "geom:bbox":"29.29371,1.39026,29.29371,1.39026",
     "geom:latitude":1.39026,
     "geom:longitude":29.29371,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"03",
+    "gn:asciiname":"Lumalisa",
+    "gn:country_code":"CD",
+    "gn:dem":896,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514320,
+    "gn:latitude":1.39026,
+    "gn:longitude":29.29371,
+    "gn:modification_date":"2023-02-23",
+    "gn:name":"Lumalisa",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679797 (Ituri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514320: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514320"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013307,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Lumalisa",
     "wof:parent_id":1091679797,
     "wof:placetype":"locality",

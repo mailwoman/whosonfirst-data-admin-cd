@@ -9,6 +9,19 @@
     "geom:bbox":"26.69007,-2.5958,26.69007,-2.5958",
     "geom:latitude":-2.5958,
     "geom:longitude":26.69007,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Lutala",
+    "gn:country_code":"CD",
+    "gn:dem":815,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13414233,
+    "gn:latitude":-2.5958,
+    "gn:longitude":26.69007,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Lutala",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680093 (Maniema), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13414233: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13414233"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013401,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Lutala",
     "wof:parent_id":1091680093,
     "wof:placetype":"locality",

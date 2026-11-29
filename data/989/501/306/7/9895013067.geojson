@@ -9,6 +9,19 @@
     "geom:bbox":"23.00368,2.22862,23.00368,2.22862",
     "geom:latitude":2.22862,
     "geom:longitude":23.00368,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"04",
+    "gn:asciiname":"Olikwangola",
+    "gn:country_code":"CD",
+    "gn:dem":383,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11903459,
+    "gn:latitude":2.22862,
+    "gn:longitude":23.00368,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Olikwangola",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679647 (Mongala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903459: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903459"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013067,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Olikwangola",
     "wof:parent_id":1091679647,
     "wof:placetype":"locality",

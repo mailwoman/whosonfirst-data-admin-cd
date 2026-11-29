@@ -9,6 +9,19 @@
     "geom:bbox":"18.57538,-6.32407,18.57538,-6.32407",
     "geom:latitude":-6.32407,
     "geom:longitude":18.57538,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"03",
+    "gn:asciiname":"Kabanga",
+    "gn:country_code":"CD",
+    "gn:dem":848,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13413781,
+    "gn:latitude":-6.32407,
+    "gn:longitude":18.57538,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Kabanga",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679429 (Kwango), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13413781: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13413781"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013397,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kabanga",
     "wof:parent_id":1091679429,
     "wof:placetype":"locality",

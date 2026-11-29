@@ -9,6 +9,19 @@
     "geom:bbox":"20.32272,4.73417,20.32272,4.73417",
     "geom:latitude":4.73417,
     "geom:longitude":20.32272,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"06",
+    "gn:asciiname":"Gbangbalu",
+    "gn:country_code":"CD",
+    "gn:dem":387,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11903700,
+    "gn:latitude":4.73417,
+    "gn:longitude":20.32272,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Gbangbalu",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679605 (Nord-Ubangi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903700: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903700"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013080,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Gbangbalu",
     "wof:parent_id":1091679605,
     "wof:placetype":"locality",

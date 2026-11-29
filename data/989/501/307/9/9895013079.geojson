@@ -9,6 +9,19 @@
     "geom:bbox":"20.40041,4.66554,20.40041,4.66554",
     "geom:latitude":4.66554,
     "geom:longitude":20.40041,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Bakingi",
+    "gn:country_code":"CD",
+    "gn:dem":388,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11903675,
+    "gn:latitude":4.66554,
+    "gn:longitude":20.40041,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Bakingi",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679605 (Nord-Ubangi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903675: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903675"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013079,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Bakingi",
     "wof:parent_id":1091679605,
     "wof:placetype":"locality",

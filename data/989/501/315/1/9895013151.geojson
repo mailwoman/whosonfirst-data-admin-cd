@@ -9,6 +9,19 @@
     "geom:bbox":"29.68385,1.17155,29.68385,1.17155",
     "geom:latitude":1.17155,
     "geom:longitude":29.68385,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Manzobe",
+    "gn:country_code":"CD",
+    "gn:dem":1060,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12253535,
+    "gn:latitude":1.17155,
+    "gn:longitude":29.68385,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Manzobe",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679797 (Ituri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12253535: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12253535"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013151,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Manzobe",
     "wof:parent_id":1091679797,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"20.00641,1.96655,20.00641,1.96655",
     "geom:latitude":1.96655,
     "geom:longitude":20.00641,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Ikonongo",
+    "gn:country_code":"CD",
+    "gn:dem":390,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13413380,
+    "gn:latitude":1.96655,
+    "gn:longitude":20.00641,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Ikonongo",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679647 (Mongala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13413380: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13413380"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013372,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Ikonongo",
     "wof:parent_id":1091679647,
     "wof:placetype":"locality",

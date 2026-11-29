@@ -9,6 +9,19 @@
     "geom:bbox":"26.84491,-9.98612,26.84491,-9.98612",
     "geom:latitude":-9.98612,
     "geom:longitude":26.84491,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"03",
+    "gn:asciiname":"Kalwa",
+    "gn:country_code":"CD",
+    "gn:dem":911,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13426547,
+    "gn:latitude":-9.98612,
+    "gn:longitude":26.84491,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Kalwa",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680197 (Kolwezi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13426547: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13426547"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013462,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kalwa",
     "wof:parent_id":1091680197,
     "wof:placetype":"locality",

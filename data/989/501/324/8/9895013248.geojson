@@ -9,6 +9,19 @@
     "geom:bbox":"28.99518,-1.58727,28.99518,-1.58727",
     "geom:latitude":-1.58727,
     "geom:longitude":28.99518,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"03",
+    "gn:asciiname":"Muvugni",
+    "gn:country_code":"CD",
+    "gn:dem":2193,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510877,
+    "gn:latitude":-1.58727,
+    "gn:longitude":28.99518,
+    "gn:modification_date":"2023-02-01",
+    "gn:name":"Muvugni",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679863 (Nord-Kivu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510877: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510877"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013248,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Muvugni",
     "wof:parent_id":1091679863,
     "wof:placetype":"locality",

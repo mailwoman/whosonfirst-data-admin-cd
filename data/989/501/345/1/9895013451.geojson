@@ -9,6 +9,19 @@
     "geom:bbox":"22.54883,-8.42181,22.54883,-8.42181",
     "geom:latitude":-8.42181,
     "geom:longitude":22.54883,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Mbangu",
+    "gn:country_code":"CD",
+    "gn:dem":872,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13426365,
+    "gn:latitude":-8.42181,
+    "gn:longitude":22.54883,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Mbangu",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680239 (Lualaba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13426365: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13426365"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013451,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Mbangu",
     "wof:parent_id":1091680239,
     "wof:placetype":"locality",

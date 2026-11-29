@@ -9,6 +9,19 @@
     "geom:bbox":"20.06562,3.20468,20.06562,3.20468",
     "geom:latitude":3.20468,
     "geom:longitude":20.06562,
+    "gn:admin1_code":"28",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Bogwalo",
+    "gn:country_code":"CD",
+    "gn:dem":501,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13413005,
+    "gn:latitude":3.20468,
+    "gn:longitude":20.06562,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Bogwalo",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679559 (Sud-Ubangi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13413005: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13413005"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013344,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Bogwalo",
     "wof:parent_id":1091679559,
     "wof:placetype":"locality",

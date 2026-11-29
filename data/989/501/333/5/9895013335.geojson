@@ -9,6 +9,19 @@
     "geom:bbox":"27.02082,1.38121,27.02082,1.38121",
     "geom:latitude":1.38121,
     "geom:longitude":27.02082,
+    "gn:admin1_code":"30",
+    "gn:admin2_code":"11",
+    "gn:asciiname":"Bafwamaboku",
+    "gn:country_code":"CD",
+    "gn:dem":577,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13412564,
+    "gn:latitude":1.38121,
+    "gn:longitude":27.02082,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Bafwamaboku",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679679 (Tshopo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13412564: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13412564"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013335,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Bafwamaboku",
     "wof:parent_id":1091679679,
     "wof:placetype":"locality",

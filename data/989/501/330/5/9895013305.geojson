@@ -9,6 +9,19 @@
     "geom:bbox":"24.0756,1.75493,24.0756,1.75493",
     "geom:latitude":1.75493,
     "geom:longitude":24.0756,
+    "gn:admin1_code":"30",
+    "gn:admin2_code":"09",
+    "gn:asciiname":"Bokondondu",
+    "gn:country_code":"CD",
+    "gn:dem":441,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514180,
+    "gn:latitude":1.75493,
+    "gn:longitude":24.0756,
+    "gn:modification_date":"2023-02-21",
+    "gn:name":"Bokondondu",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679679 (Tshopo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514180: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514180"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013305,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Bokondondu",
     "wof:parent_id":1091679679,
     "wof:placetype":"locality",

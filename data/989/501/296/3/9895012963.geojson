@@ -9,6 +9,19 @@
     "geom:bbox":"26.28445,-2.70884,26.28445,-2.70884",
     "geom:latitude":-2.70884,
     "geom:longitude":26.28445,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Kalima",
+    "gn:country_code":"CD",
+    "gn:dem":607,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":214927,
+    "gn:latitude":-2.70884,
+    "gn:longitude":26.28445,
+    "gn:modification_date":"2023-05-28",
+    "gn:name":"Kalima",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680093 (Maniema), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 214927: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/214927"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012963,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kalima",
     "wof:parent_id":1091680093,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.37064,0.27056,29.37064,0.27056",
     "geom:latitude":0.27056,
     "geom:longitude":29.37064,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Busoko",
+    "gn:country_code":"CD",
+    "gn:dem":1740,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11926378,
+    "gn:latitude":0.27056,
+    "gn:longitude":29.37064,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Busoko",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679863 (Nord-Kivu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11926378: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11926378"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013125,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Busoko",
     "wof:parent_id":1091679863,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.80215,-4.08876,22.80215,-4.08876",
     "geom:latitude":-4.08876,
     "geom:longitude":22.80215,
+    "gn:admin1_code":"27",
+    "gn:admin2_code":"06",
+    "gn:asciiname":"Pania Dibele",
+    "gn:country_code":"CD",
+    "gn:dem":392,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12503834,
+    "gn:latitude":-4.08876,
+    "gn:longitude":22.80215,
+    "gn:modification_date":"2023-01-10",
+    "gn:name":"Pania Dibele",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680399 (Sankuru), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12503834: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503834"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013184,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Pania Dibele",
     "wof:parent_id":1091680399,
     "wof:placetype":"locality",

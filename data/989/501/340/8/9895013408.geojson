@@ -9,6 +9,19 @@
     "geom:bbox":"20.09828,-4.55088,20.09828,-4.55088",
     "geom:latitude":-4.55088,
     "geom:longitude":20.09828,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Kangutu",
+    "gn:country_code":"CD",
+    "gn:dem":393,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13414282,
+    "gn:latitude":-4.55088,
+    "gn:longitude":20.09828,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Kangutu",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680543 (Kasai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13414282: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13414282"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013408,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kangutu",
     "wof:parent_id":1091680543,
     "wof:placetype":"locality",

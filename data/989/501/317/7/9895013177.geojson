@@ -9,6 +9,19 @@
     "geom:bbox":"20.81597,-4.61428,20.81597,-4.61428",
     "geom:latitude":-4.61428,
     "geom:longitude":20.81597,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Kambembe",
+    "gn:country_code":"CD",
+    "gn:dem":456,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12503785,
+    "gn:latitude":-4.61428,
+    "gn:longitude":20.81597,
+    "gn:modification_date":"2023-01-09",
+    "gn:name":"Kambembe",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680543 (Kasai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12503785: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503785"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013177,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kambembe",
     "wof:parent_id":1091680543,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"23.38174,1.37353,23.38174,1.37353",
     "geom:latitude":1.37353,
     "geom:longitude":23.38174,
+    "gn:admin1_code":"30",
+    "gn:admin2_code":"09",
+    "gn:asciiname":"Isako",
+    "gn:country_code":"CD",
+    "gn:dem":429,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514529,
+    "gn:latitude":1.37353,
+    "gn:longitude":23.38174,
+    "gn:modification_date":"2023-02-28",
+    "gn:name":"Isako",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679679 (Tshopo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514529: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514529"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013308,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Isako",
     "wof:parent_id":1091679679,
     "wof:placetype":"locality",

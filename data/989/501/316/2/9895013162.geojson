@@ -9,6 +9,19 @@
     "geom:bbox":"26.75253,-7.91655,26.75253,-7.91655",
     "geom:latitude":-7.91655,
     "geom:longitude":26.75253,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Seya-Mwanza",
+    "gn:country_code":"CD",
+    "gn:dem":913,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12503687,
+    "gn:latitude":-7.91655,
+    "gn:longitude":26.75253,
+    "gn:modification_date":"2023-01-05",
+    "gn:name":"Seya-Mwanza",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680277 (Haut-Lomami), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12503687: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503687"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013162,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Seya-Mwanza",
     "wof:parent_id":1091680277,
     "wof:placetype":"locality",

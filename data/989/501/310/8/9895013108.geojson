@@ -9,6 +9,19 @@
     "geom:bbox":"29.37173,0.51682,29.37173,0.51682",
     "geom:latitude":0.51682,
     "geom:longitude":29.37173,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"09",
+    "gn:asciiname":"Mangodomu I",
+    "gn:country_code":"CD",
+    "gn:dem":1072,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919495,
+    "gn:latitude":0.51682,
+    "gn:longitude":29.37173,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Mangodomu I",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679907 (Beni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919495: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919495"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013108,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Mangodomu I",
     "wof:parent_id":1091679907,
     "wof:placetype":"locality",

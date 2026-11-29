@@ -9,6 +9,19 @@
     "geom:bbox":"20.39884,-6.46648,20.39884,-6.46648",
     "geom:latitude":-6.46648,
     "geom:longitude":20.39884,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Mukomba",
+    "gn:country_code":"CD",
+    "gn:dem":671,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13413490,
+    "gn:latitude":-6.46648,
+    "gn:longitude":20.39884,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Mukomba",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680543 (Kasai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13413490: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13413490"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013376,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Mukomba",
     "wof:parent_id":1091680543,
     "wof:placetype":"locality",

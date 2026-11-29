@@ -9,6 +9,19 @@
     "geom:bbox":"19.13343,-4.22408,19.13343,-4.22408",
     "geom:latitude":-4.22408,
     "geom:longitude":19.13343,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"06",
+    "gn:asciiname":"Mutsunu",
+    "gn:country_code":"CD",
+    "gn:dem":457,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510941,
+    "gn:latitude":-4.22408,
+    "gn:longitude":19.13343,
+    "gn:modification_date":"2023-02-03",
+    "gn:name":"Mutsunu",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679385 (Kwilu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510941: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510941"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013257,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Mutsunu",
     "wof:parent_id":1091679385,
     "wof:placetype":"locality",

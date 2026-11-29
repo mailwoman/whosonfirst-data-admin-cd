@@ -9,6 +9,19 @@
     "geom:bbox":"30.26709,1.35633,30.26709,1.35633",
     "geom:latitude":1.35633,
     "geom:longitude":30.26709,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Nombe",
+    "gn:country_code":"CD",
+    "gn:dem":1448,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11952695,
+    "gn:latitude":1.35633,
+    "gn:longitude":30.26709,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Nombe",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679797 (Ituri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11952695: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11952695"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013137,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Nombe",
     "wof:parent_id":1091679797,
     "wof:placetype":"locality",

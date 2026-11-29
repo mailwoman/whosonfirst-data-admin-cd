@@ -9,6 +9,19 @@
     "geom:bbox":"16.73456,-2.62275,16.73456,-2.62275",
     "geom:latitude":-2.62275,
     "geom:longitude":16.73456,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"11",
+    "gn:asciiname":"Luvua",
+    "gn:country_code":"CD",
+    "gn:dem":407,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12036031,
+    "gn:latitude":-2.62275,
+    "gn:longitude":16.73456,
+    "gn:modification_date":"2021-09-09",
+    "gn:name":"Luvua",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679455 (Plateaux), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12036031: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12036031"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013140,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Luvua",
     "wof:parent_id":1091679455,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"22.05582,0.89211,22.05582,0.89211",
     "geom:latitude":0.89211,
     "geom:longitude":22.05582,
+    "gn:admin1_code":"31",
+    "gn:admin2_code":"04",
+    "gn:asciiname":"Bolima",
+    "gn:country_code":"CD",
+    "gn:dem":452,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11888200,
+    "gn:latitude":0.89211,
+    "gn:longitude":22.05582,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Bolima",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679649 (Tshuapa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11888200: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11888200"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013030,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Bolima",
     "wof:parent_id":1091679649,
     "wof:placetype":"locality",

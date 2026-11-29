@@ -9,6 +9,19 @@
     "geom:bbox":"28.18183,4.03497,28.18183,4.03497",
     "geom:latitude":4.03497,
     "geom:longitude":28.18183,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Kapili",
+    "gn:country_code":"CD",
+    "gn:dem":666,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12511110,
+    "gn:latitude":4.03497,
+    "gn:longitude":28.18183,
+    "gn:modification_date":"2023-02-08",
+    "gn:name":"Kapili",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679755 (Haut-Uele), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12511110: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12511110"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013294,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kapili",
     "wof:parent_id":1091679755,
     "wof:placetype":"locality",

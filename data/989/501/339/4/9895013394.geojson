@@ -9,6 +9,19 @@
     "geom:bbox":"26.1061,-5.70704,26.1061,-5.70704",
     "geom:latitude":-5.70704,
     "geom:longitude":26.1061,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Kamina",
+    "gn:country_code":"CD",
+    "gn:dem":653,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13413622,
+    "gn:latitude":-5.70704,
+    "gn:longitude":26.1061,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Kamina",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680435 (Kabinda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13413622: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13413622"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013394,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kamina",
     "wof:parent_id":1091680435,
     "wof:placetype":"locality",

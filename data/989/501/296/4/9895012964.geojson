@@ -9,6 +9,19 @@
     "geom:bbox":"23.36682,-1.04964,23.36682,-1.04964",
     "geom:latitude":-1.04964,
     "geom:longitude":23.36682,
+    "gn:admin1_code":"31",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Ikela",
+    "gn:country_code":"CD",
+    "gn:dem":392,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":216031,
+    "gn:latitude":-1.04964,
+    "gn:longitude":23.36682,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Ikela",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679649 (Tshuapa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 216031: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/216031"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012964,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Ikela",
     "wof:parent_id":1091679649,
     "wof:placetype":"locality",

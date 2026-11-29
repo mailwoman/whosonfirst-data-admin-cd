@@ -9,6 +9,19 @@
     "geom:bbox":"22.45284,-10.46971,22.45284,-10.46971",
     "geom:latitude":-10.46971,
     "geom:longitude":22.45284,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Dilolo",
+    "gn:country_code":"CD",
+    "gn:dem":1067,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":923218,
+    "gn:latitude":-10.46971,
+    "gn:longitude":22.45284,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Dilolo",
+    "gn:timezone":"Africa/Lubumbashi",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091680239 (Lualaba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 923218: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/923218"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012968,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Dilolo",
     "wof:parent_id":1091680239,
     "wof:placetype":"locality",

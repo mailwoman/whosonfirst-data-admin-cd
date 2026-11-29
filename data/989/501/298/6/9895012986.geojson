@@ -9,6 +9,19 @@
     "geom:bbox":"19.47895,2.48987,19.47895,2.48987",
     "geom:latitude":2.48987,
     "geom:longitude":19.47895,
+    "gn:admin1_code":"28",
+    "gn:admin2_code":"03",
+    "gn:asciiname":"Kugale",
+    "gn:country_code":"CD",
+    "gn:dem":401,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11887916,
+    "gn:latitude":2.48987,
+    "gn:longitude":19.47895,
+    "gn:modification_date":"2021-09-10",
+    "gn:name":"Kugale",
+    "gn:timezone":"Africa/Kinshasa",
     "iso:country":"CD",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091679559 (Sud-Ubangi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11887916: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11887916"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012986,
-    "wof:lastmodified":1795735031,
+    "wof:lastmodified":1795932395,
     "wof:name":"Kugale",
     "wof:parent_id":1091679559,
     "wof:placetype":"locality",

@@ -15,6 +15,13 @@
     "lbl:longitude":13.049994,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2316702: \"Boma\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2316702"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -326,6 +333,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":2316702,
         "wd:id":"Q223917"
     },
     "wof:country":"CD",
@@ -341,7 +349,7 @@
         }
     ],
     "wof:id":1141908935,
-    "wof:lastmodified":1690865839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boma",
     "wof:parent_id":1091679279,
     "wof:placetype":"locality",

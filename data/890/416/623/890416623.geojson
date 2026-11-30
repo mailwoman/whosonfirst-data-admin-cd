@@ -16,9 +16,19 @@
     "lbl:bbox":"15.1946,-4.41021,15.3946,-4.21021",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 7701220: \"geonameid=7701220 name=Gombe feature=A.ADM3 country=CD admin1=06 latitude=-4.3073 longitude=15.3055 population=0 alternatenames=Kalina,Kin-gombe,Kinshasa-Gombe,La gombe\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/7701220"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":9.0,
+    "name:und_x_variant":[
+        "Gombe"
+    ],
     "qs:name":"commune de Gombe",
     "qs:photos_9r":0,
     "qs:photos_sr":0,
@@ -46,7 +56,7 @@
         }
     ],
     "wof:id":890416623,
-    "wof:lastmodified":1566636378,
+    "wof:lastmodified":1796066469,
     "wof:name":"commune de Gombe",
     "wof:parent_id":85669997,
     "wof:placetype":"localadmin",

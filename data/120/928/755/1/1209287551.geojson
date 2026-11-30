@@ -26,6 +26,13 @@
     "lbl:bbox":"26.02733,-8.71925,26.06733,-8.67925",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 10041132: \"geonameid=10041132 name=Gombe feature=P.PPL country=CD admin1=15 latitude=-8.69925 longitude=26.04733 population=0; admin1CodesASCII.txt: CD.15\tHaut-Lomami\tHaut-Lomami\t216141\"",
+            "property":"wof:parent_id",
+            "url":"https://www.geonames.org/10041132"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -122,7 +129,10 @@
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
-        85632643
+        85632643,
+        85670015,
+        102191573,
+        1091680277
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -132,14 +142,17 @@
     "wof:geomhash":"63a4a502d6c7d71da0ef2ea4858e0cea",
     "wof:hierarchy":[
         {
+            "continent_id":102191573,
             "country_id":85632643,
-            "locality_id":1209287551
+            "county_id":1091680277,
+            "locality_id":1209287551,
+            "region_id":85670015
         }
     ],
     "wof:id":1209287551,
-    "wof:lastmodified":1794999722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gombe",
-    "wof:parent_id":85632643,
+    "wof:parent_id":1091680277,
     "wof:placetype":"locality",
     "wof:repo":"whosonfirst-data-admin-cd",
     "wof:superseded_by":[],

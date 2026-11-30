@@ -15,6 +15,13 @@
     "lbl:longitude":28.016677,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 206847: \"Nyunzu\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/206847"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -218,6 +225,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":206847,
         "wd:id":"Q3346723"
     },
     "wof:country":"CD",
@@ -233,7 +241,7 @@
         }
     ],
     "wof:id":1141907759,
-    "wof:lastmodified":1690865841,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyunzu",
     "wof:parent_id":1091680307,
     "wof:placetype":"locality",

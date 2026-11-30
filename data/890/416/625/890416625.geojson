@@ -16,9 +16,19 @@
     "lbl:bbox":"15.2279,-4.41783,15.4279,-4.21783",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8260586: \"geonameid=8260586 name=Barumbu feature=A.ADM3 country=CD admin1=06 latitude=-4.31667 longitude=15.31667 population=0\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/8260586"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":7.0,
+    "name:und_x_variant":[
+        "Barumbu"
+    ],
     "qs:name":"commune de Barumbu",
     "qs:photos_9r":0,
     "qs:photos_sr":0,
@@ -46,7 +56,7 @@
         }
     ],
     "wof:id":890416625,
-    "wof:lastmodified":1566636378,
+    "wof:lastmodified":1796066469,
     "wof:name":"commune de Barumbu",
     "wof:parent_id":85669997,
     "wof:placetype":"localadmin",
